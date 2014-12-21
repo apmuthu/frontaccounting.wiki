@@ -1,7 +1,7 @@
-![Image 1](https://github.com/apmuthu/frontac24/wiki/images/bkup_ren_screenshots/FA_Rename_Backup_ss1.png)
-![Image 2](https://github.com/apmuthu/frontac24/wiki/images/bkup_ren_screenshots/FA_Rename_Backup_ss2.png)
-![Image 3](https://github.com/apmuthu/frontac24/wiki/images/bkup_ren_screenshots/FA_Rename_Backup_ss2a.png)
-![Image 4](https://github.com/apmuthu/frontac24/wiki/images/bkup_ren_screenshots/FA_Rename_Backup_ss2b.png)
-![Image 5](https://github.com/apmuthu/frontac24/wiki/images/bkup_ren_screenshots/FA_Rename_Backup_ss3.png)
-![Image 6](https://github.com/apmuthu/frontac24/wiki/images/bkup_ren_screenshots/FA_Rename_Backup_ss3b.png)
+![Choose File](https://github.com/apmuthu/frontac24/wiki/images/bkup_ren_screenshots/FA_Rename_Backup_ss1.png)
+![Submit](https://github.com/apmuthu/frontac24/wiki/images/bkup_ren_screenshots/FA_Rename_Backup_ss2.png)
+![Result](https://github.com/apmuthu/frontac24/wiki/images/bkup_ren_screenshots/FA_Rename_Backup_ss3.png)
+![Submit sql file](https://github.com/apmuthu/frontac24/wiki/images/bkup_ren_screenshots/FA_Rename_Backup_ss2a.png)
+![.sql file result](https://github.com/apmuthu/frontac24/wiki/images/bkup_ren_screenshots/FA_Rename_Backup_ss2b.png)
+![.sql.gz file result](https://github.com/apmuthu/frontac24/wiki/images/bkup_ren_screenshots/FA_Rename_Backup_ss3b.png)
 
