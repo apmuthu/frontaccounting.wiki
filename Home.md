@@ -2,7 +2,7 @@
 * This wiki will supplement the official [FA Wiki](http://frontaccounting.com/fawiki/).
 
 ### Pending inclusions into the FA core
-* [FA Backup Rename Feature](http://frontaccounting.com/punbb/viewtopic.php?id=5399)
+* [FA Backup Rename Feature](http://frontaccounting.com/punbb/viewtopic.php?id=5399) | [FA Backup Rename Screenshots]
 * [Local Repo of FA pkgs](http://frontaccounting.com/punbb/viewtopic.php?id=5183)
 
 ### Unused Fields
