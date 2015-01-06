@@ -1,5 +1,6 @@
 ## FrontAccounting Support Wiki
 * This wiki will supplement the official [FA Wiki](http://frontaccounting.com/fawiki/).
+* FAMods users and newbies can follow [this forum thread](http://frontaccounting.com/punbb/viewtopic.php?pid=21991#p21991).
 
 ### Pending inclusions into the FA core
 * [FA Backup Rename Feature](http://frontaccounting.com/punbb/viewtopic.php?id=5399) | [[Screenshots|FA Backup Rename Screenshots]]
