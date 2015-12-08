@@ -14,6 +14,9 @@
 ### Extensions Fixes
 * [Theme grayred name fix](http://frontaccounting.com/punbb/viewtopic.php?id=5352)
 
+### Connectors
+* [WP Connector](https://github.com/apmuthu/frontaccounting/wiki/files/frontaccounting-connect.zip)
+
 ### FA 2.4 Info
 * [FA v2.4 Support Wiki](https://github.com/apmuthu/frontac24/wiki)
 * [FA Forum Post of v2.4 changes](http://frontaccounting.com/punbb/viewtopic.php?id=5380)
